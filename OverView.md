@@ -4,7 +4,7 @@
 Comparar dois Json's devolvendo os seguintes insights
 * se forem iguais nada é retornado HTTP 201 NO_CONTENT
 * se um dos json's for inválido é retornado HTTP 400 BAD_REQUEST
-* se forem diferente, é retornado :
+* se forem diferentes, são retornadas:
     * quais propriedades existem apenas na esquerda
     * quais propriedades existem apenas na direita
     * quais propriedades existem na esquerda e na direita mas com valores diferentes
